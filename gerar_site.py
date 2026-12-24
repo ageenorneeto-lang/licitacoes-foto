@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import agente_licitacoes_foto as ag
 
-UFS = ["SP"]  # acrescente estados, ex.: ["SP", "PR", "MS"]
+UFS = ["SP", "PR", "MG"]  # acrescente estados, ex.: ["SP", "PR", "MS"]
 
 achados, falhas = {}, 0
 for uf in UFS:
